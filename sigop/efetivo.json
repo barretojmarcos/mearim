@@ -4,6 +4,6 @@
   "sessao": {
     "ultimo_ok": "2026-11-24T12:08:02-03:00",
     "falha_desde": "2026-12-01T08:00:06-03:00",
-    "erro": "sem_sessao"
+    "erro": "chrome_indisponivel"
   }
 }
