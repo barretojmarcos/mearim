@@ -4,6 +4,6 @@
   "sessao": {
     "ultimo_ok": "2026-11-24T12:08:02-03:00",
     "falha_desde": "2026-12-01T08:00:06-03:00",
-    "erro": "chrome_indisponivel"
+    "erro": "chrome_indisponivel: SIGOP abriu página de erro no Chrome (site responde fora dele)"
   }
 }
