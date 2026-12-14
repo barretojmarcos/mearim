@@ -46,7 +46,7 @@
   },
   "sessao": {
     "ultimo_ok": "2026-12-13T11:04:04-03:00",
-    "falha_desde": null,
-    "erro": null
+    "falha_desde": "2026-12-14T12:49:28-03:00",
+    "erro": "sem_sessao"
   }
 }
